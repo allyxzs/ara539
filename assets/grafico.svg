@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="384" viewBox="0 0 820 384" role="img">
+<rect width="820" height="384" fill="#101820"/>
+<text x="36" y="44" font-family="monospace" font-size="24" fill="#f4d35e">ARA 539 · SÚMULA — PONTOS DA LIGA (DEMO)</text>
+<text x="36" y="70" font-family="monospace" font-size="13" fill="#9fb3c8">liga fictícia de 6 times · barra = pontos · selo = Elo</text>
+<text x="36" y="116" font-family="monospace" font-size="15" fill="#eef3f8">1º Estrelas do Norte</text>
+<rect x="300" y="96" width="430" height="26" rx="3" fill="#f4d35e"/>
+<text x="738" y="115" font-family="monospace" font-size="15" fill="#eef3f8">13 pts · Elo 1556 · VVVVE</text>
+<text x="36" y="160" font-family="monospace" font-size="15" fill="#eef3f8">2º Águias do Vale</text>
+<rect x="300" y="140" width="330" height="26" rx="3" fill="#7fd1ae"/>
+<text x="638" y="159" font-family="monospace" font-size="15" fill="#eef3f8">10 pts · Elo 1526 · VEVDV</text>
+<text x="36" y="204" font-family="monospace" font-size="15" fill="#eef3f8">3º Bravos do Porto</text>
+<rect x="300" y="184" width="264" height="26" rx="3" fill="#6ec1e4"/>
+<text x="572" y="203" font-family="monospace" font-size="15" fill="#eef3f8">8 pts · Elo 1511 · DVEVE</text>
+<text x="36" y="248" font-family="monospace" font-size="15" fill="#eef3f8">4º Dragões do Sul</text>
+<rect x="300" y="228" width="132" height="26" rx="3" fill="#e8a2bf"/>
+<text x="440" y="247" font-family="monospace" font-size="15" fill="#eef3f8">4 pts · Elo 1473 · EDDDV</text>
+<text x="36" y="292" font-family="monospace" font-size="15" fill="#eef3f8">5º Farol Atlético</text>
+<rect x="300" y="272" width="99" height="26" rx="3" fill="#c9b8e8"/>
+<text x="407" y="291" font-family="monospace" font-size="15" fill="#eef3f8">3 pts · Elo 1472 · DEEED</text>
+<text x="36" y="336" font-family="monospace" font-size="15" fill="#eef3f8">6º Cometas</text>
+<rect x="300" y="316" width="66" height="26" rx="3" fill="#f2a65a"/>
+<text x="374" y="335" font-family="monospace" font-size="15" fill="#eef3f8">2 pts · Elo 1462 · EDDED</text>
+</svg>

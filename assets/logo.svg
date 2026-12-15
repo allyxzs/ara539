@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+<rect width="192" height="192" rx="28" fill="#101820"/>
+<rect x="26" y="34" width="96" height="124" rx="4" fill="#fdf6e3" transform="rotate(-4 74 96)"/>
+<g stroke="#b9ab8a" stroke-width="3"><line x1="38" y1="66" x2="108" y2="58"/><line x1="40" y1="88" x2="110" y2="80"/><line x1="42" y1="110" x2="112" y2="102"/><line x1="44" y1="132" x2="114" y2="124"/></g>
+<text x="40" y="56" font-family="monospace" font-size="15" font-weight="bold" fill="#26303c" transform="rotate(-4 74 96)">SÚMULA</text>
+<rect x="132" y="30" width="30" height="56" rx="15" fill="#3a4a5f"/>
+<g stroke="#101820" stroke-width="3"><line x1="134" y1="44" x2="160" y2="44"/><line x1="134" y1="56" x2="160" y2="56"/><line x1="134" y1="68" x2="160" y2="68"/></g>
+<line x1="147" y1="86" x2="147" y2="140" stroke="#3a4a5f" stroke-width="7"/>
+<rect x="118" y="140" width="58" height="10" rx="5" fill="#24344d"/>
+<circle cx="52" cy="150" r="17" fill="#f4d35e"/><text x="52" y="157" text-anchor="middle" font-family="monospace" font-size="16" font-weight="bold" fill="#101820">539</text>
+</svg>
